@@ -1,5 +1,10 @@
 # Encrypted Notes
 
+[![Swift Tests](https://github.com/ZachPhillipsGary/notebook/actions/workflows/swift-tests.yml/badge.svg)](https://github.com/ZachPhillipsGary/notebook/actions/workflows/swift-tests.yml)
+[![Swift](https://img.shields.io/badge/Swift-5.9-orange.svg)](https://swift.org)
+[![Platform](https://img.shields.io/badge/Platform-iOS%20%7C%20iPadOS%20%7C%20macOS-blue.svg)](https://developer.apple.com)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 A SwiftUI-based notes application with end-to-end encryption and real-time sync across iOS, iPadOS, and macOS. Features include markdown editing, canvas drawing with Apple Pencil support, and seamless iCloud synchronization.
 
 ## Features
