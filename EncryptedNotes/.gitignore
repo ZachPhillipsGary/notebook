@@ -1,0 +1,110 @@
+# Xcode
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcworkspace/contents.xcworkspacedata
+*.xcworkspace/*
+!*.xcworkspace/contents.xcworkspacedata
+!*.xcworkspace/xcshareddata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+*.xcodeproj
+
+# CocoaPods
+Pods/
+*.xcworkspace
+Podfile.lock
+
+# Carthage
+Cartfile.resolved
+Carthage/Build/
+
+# Accio dependency manager
+Dependencies/
+.accio/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Code Injection
+iOSInjectionProject/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Xcode User State
+*.xcuserstate
+*.xcuserdatad
+
+# DerivedData
+DerivedData/
+
+# Build products
+build/
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift PM artifacts
+/.build
+/Packages
+xcuserdata/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*~.nib
+*.swp
+*.bak
+*.tmp
+*.temp
+
+# Test results
+*.gcov
+*.gcno
+*.gcda
+coverage/
+
+# Secrets and credentials
+*.pem
+*.key
+secrets.json
+credentials.json
+.env
+.env.*
+
+# CloudKit
+*.ckassets
